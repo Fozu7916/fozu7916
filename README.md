@@ -5,7 +5,7 @@
 
 **Junior Backend Engineer | C# / .NET**
 
-[Portfolio](https://fozu-dev.site) · [GitHub](https://github.com/Fozu7916) · [Telegram](https://t.me/FozuZXC) · [Email](mailto:alekseylis211@mail.ru)
+[Portfolio](https://fozu-dev.site)  · [Telegram](https://t.me/FozuZXC) · Mail: alekseylis211@mail.ru
 
 Building reliable backend systems, high-performance data processing pipelines, and real-time applications.
 
