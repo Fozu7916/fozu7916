@@ -118,27 +118,22 @@ An early full-stack project built with ASP.NET Core.
 
 `PostgreSQL` `Redis` `MySQL` `Entity Framework Core` `Dapper`
 
-### Architecture & Distributed Systems
 
-`Clean Architecture` `Idempotency` `Cursor-based Pagination` `ULID` `Delta Synchronization` `Real-time Communication`
+### Message Brokers & Distributed Systems
+
+`Apache` `Kafka` `RabbitMQ` `Idempotency` `Cursor-based Pagination` `ULID Delta Synchronization` `Real-time Communication`
 
 ### Testing & Infrastructure
 
 `xUnit` `Integration Testing` `Testcontainers` `Docker` `Docker Compose` `Linux` `Git` `GitHub Actions` `CI/CD`
-
-### Additional Technologies
-
-`TypeScript` `React` `Vite` `Python` `S3-compatible Object Storage`
 
 ---
 
 ## 🎓 Education
 
 **Tomsk Polytechnic University**
-
-School of Information Technology and Robotics
-
-B.Sc. in Software Engineering · 1st Year · Expected Graduation: 2030
+**School of Information Technology and Robotics**
+**B.Sc. in Software Engineering · Expected Graduation: 2030**
 
 ---
 
