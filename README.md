@@ -1,13 +1,12 @@
-
 <div align="center">
 
 # Aleksey Shikin
 
-**Junior Backend Engineer | C# / .NET**
+**Backend Engineer | C# / .NET**
 
-[Portfolio](https://fozu-dev.site)  · [Telegram](https://t.me/FozuZXC) · Mail: alekseylis211@mail.ru
+[Portfolio](https://fozu-dev.site) · [Telegram](https://t.me/FozuZXC) · Mail: alekseylis211@mail.ru
 
-Building reliable backend systems, high-performance data processing pipelines, and real-time applications.
+Building reliable backend systems, real-time applications, and high-performance data processing pipelines.
 
 Focused on **system design, data consistency, performance optimization, and backend engineering**.
 
@@ -17,18 +16,18 @@ Focused on **system design, data consistency, performance optimization, and back
 
 ## 👨‍💻 About Me
 
-I'm a Backend Developer specializing in **C# and the .NET ecosystem**, with a strong focus on building reliable, maintainable, and performance-oriented software.
+I'm a Backend Developer specializing in **C# and the .NET ecosystem**.
 
-I enjoy solving engineering problems that go beyond basic CRUD: designing synchronization protocols, handling distributed state, optimizing database access, and building systems that remain consistent under retries and unreliable connections.
+I work on backend systems involving synchronization protocols, distributed state, database access, and real-time communication.
 
-Currently, I'm developing an offline-first messaging backend and a high-performance geospatial data processing pipeline.
+Currently developing an offline-first messaging backend and a high-performance geospatial data processing pipeline.
 
 - **Backend:** C#, .NET 10, ASP.NET Core
 - **Databases:** PostgreSQL, Redis, EF Core, Dapper
 - **Architecture:** REST APIs, real-time communication, idempotency, synchronization protocols
 - **Engineering:** Integration testing, performance optimization, Docker, CI/CD
 
-Software Engineering student at **Tomsk Polytechnic University**, looking for opportunities to contribute to real-world backend systems as a Junior Backend Engineer.
+Software Engineering student at **Tomsk Polytechnic University**.
 
 ---
 
@@ -36,18 +35,16 @@ Software Engineering student at **Tomsk Polytechnic University**, looking for op
 
 ### 💬 [Offline-First Messenger](https://github.com/Fozu7916/offline-first-messenger)
 
-**A real-time messaging backend designed for reliable message delivery and synchronization across unreliable network connections.**
-
-A team-built project focused on backend architecture, data consistency, and fault-tolerant communication.
+Real-time messaging backend designed for reliable message delivery and synchronization across unreliable network connections.
 
 - Implemented real-time messaging using ASP.NET Core SignalR and WebSockets
 - Designed idempotent message processing to prevent duplicates during client retries
-- Implemented cursor-based delta synchronization using ULIDs to retrieve missed messages after reconnection
-- Built authentication infrastructure with JWT, refresh token rotation, email verification, and password recovery
-- Designed relational data models for private conversations, group chats, and message interactions
-- Integrated PostgreSQL, EF Core, and Dapper for persistence and query execution
+- Implemented ULID-based cursor synchronization to retrieve missed messages after reconnection
+- Built JWT authentication, refresh token rotation, email verification, and password recovery
+- Designed relational models for private conversations, group chats, and message interactions
+- Integrated PostgreSQL, EF Core, and Dapper
 - Developed integration tests with xUnit, PostgreSQL, Redis, and Docker
-- Configured CI/CD pipelines with GitHub Actions and automated deployment
+- Configured CI/CD pipelines with GitHub Actions
 
 **Live Demo:** [messenger1-g19r.onrender.com](https://messenger1-g19r.onrender.com)
 
@@ -59,16 +56,14 @@ A team-built project focused on backend architecture, data consistency, and faul
 
 ### 🛰️ [DroneLiDAR](https://github.com/Fozu7916/LidarMVP)
 
-**High-performance .NET pipeline for processing and comparing LiDAR point-cloud datasets.**
-
-A computational project focused on numerical algorithms, memory efficiency, and reproducible geospatial analysis.
+High-performance .NET pipeline for processing and comparing LiDAR point-cloud datasets.
 
 - Implemented streaming LAS/LAZ ingestion for large point-cloud datasets
 - Developed ICP-based registration with stable-zone alignment
 - Implemented terrain difference analysis and cut/fill volume calculations
-- Generated DEMs and auditable HTML/CSV reports
-- Added SHA-256 manifests and built-in self-tests for reproducibility
-- Optimized processing to handle 4M+ points in approximately 3 seconds on an Intel i5-12450H
+- Generated DEMs and reproducible HTML/CSV reports
+- Added SHA-256 manifests and built-in self-tests
+- Optimized processing to handle **4M+ points in approximately 3 seconds** on an Intel i5-12450H
 
 `C#` `.NET 10` `Algorithms` `ICP` `Kabsch` `LAS/LAZ` `DEM` `Performance Engineering`
 
@@ -76,11 +71,11 @@ A computational project focused on numerical algorithms, memory efficiency, and 
 
 ### 🎯 [IT Career Test](https://github.com/Fozu7916/ItTest)
 
-**A data-driven career guidance application evaluating aptitude across 14 IT specializations.**
+Data-driven career guidance application evaluating aptitude across 14 IT specializations.
 
-- Implemented a weighted scoring system based on skills, interests, and soft skills
+- Implemented weighted scoring based on skills, interests, and soft skills
 - Developed quick and comprehensive assessment modes
-- Provided transparent score breakdowns and ranked specialization matches
+- Provided score breakdowns and ranked specialization matches
 
 **Live Demo:** [GitHub Pages](https://fozu7916.github.io/ItTest/)
 
@@ -90,7 +85,7 @@ A computational project focused on numerical algorithms, memory efficiency, and 
 
 ### ⚡ [HacatonProTechno](https://github.com/Fozu7916/HacatonProTechno)
 
-**Asynchronous content collection, scoring, analytics, and publishing pipeline for VK and Telegram.**
+Asynchronous content collection, scoring, analytics, and publishing pipeline for VK and Telegram.
 
 Hackathon project that resulted in a job offer from Apogey 1C.
 
@@ -100,9 +95,7 @@ Hackathon project that resulted in a job offer from Apogey 1C.
 
 ### 💙 [AlekseyBook](https://github.com/Fozu7916/AlekseyBook)
 
-**Legacy social network MVP featuring profiles, friendships, posts, and real-time messaging.**
-
-An early full-stack project built with ASP.NET Core.
+Social network MVP featuring profiles, friendships, posts, and real-time messaging.
 
 `ASP.NET Core` `EF Core` `MySQL` `SignalR` `React`
 
@@ -118,10 +111,13 @@ An early full-stack project built with ASP.NET Core.
 
 `PostgreSQL` `Redis` `MySQL` `Entity Framework Core` `Dapper`
 
+### Message Brokers
 
-### Message Brokers & Distributed Systems
+`Apache Kafka` `RabbitMQ`
 
-`Apache` `Kafka` `RabbitMQ` `Idempotency` `Cursor-based Pagination` `ULID Delta Synchronization` `Real-time Communication`
+### Architecture & Communication
+
+`Idempotency` `Cursor-based Synchronization` `ULID Delta Synchronization` `Real-time Communication` `WebSockets` `JWT Authentication`
 
 ### Testing & Infrastructure
 
@@ -131,9 +127,9 @@ An early full-stack project built with ASP.NET Core.
 
 ## 🎓 Education
 
-**Tomsk Polytechnic University**
-**School of Information Technology and Robotics**
-**B.Sc. in Software Engineering · Expected Graduation: 2030**
+**Tomsk Polytechnic University**  
+**School of Information Technology and Robotics**  
+B.Sc. in Software Engineering · Expected Graduation: 2030
 
 ---
 
